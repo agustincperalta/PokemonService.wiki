@@ -104,19 +104,3 @@ Métodos Disponibles
       </soapenv:Body>
    </soapenv:Envelope>
    ```
-
-### Nota:
-Todos los métodos SOAP aceptan como parámetro un String que corresponde al nombre del Pokémon, encapsulado en la solicitud correspondiente (por ejemplo, `GetPokemonAbilitiesRequest`).
-
-### Ejemplo de Solicitud SOAP
-
-```xml
-<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:poke="http://bankaya.com/soap/pokemon/v1">
-   <soapenv:Header/>
-   <soapenv:Body>
-      <poke:GetPokemonAbilitiesRequest>
-         <poke:pokemonName>Pikachu</poke:pokemonName>
-      </poke:GetPokemonAbilitiesRequest>
-   </soapenv:Body>
-</soapenv:Envelope>
-```
