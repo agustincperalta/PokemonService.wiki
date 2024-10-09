@@ -1,7 +1,7 @@
 
 El servicio expone los siguientes métodos SOAP para interactuar con la información de los Pokémon. Cada operación espera una solicitud SOAP con el nombre del Pokémon y devuelve la información correspondiente en una respuesta SOAP.
 
-### Métodos Disponibles
+Métodos Disponibles
 
 - ### **getPokemonAbilities**
    - Descripción: Obtiene las habilidades del Pokémon dado su nombre.
