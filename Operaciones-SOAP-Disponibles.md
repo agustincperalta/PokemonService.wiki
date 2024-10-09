@@ -1,6 +1,16 @@
 
 El servicio expone los siguientes métodos SOAP para interactuar con la información de los Pokémon. Cada operación espera una solicitud SOAP con el nombre del Pokémon y devuelve la información correspondiente en una respuesta SOAP.
 
+
+El endpoint para acceder a los servicios es:
+
+`http://{host}:{port}/ws/pokemon`
+
+Consulta por curl:
+
+ ```bash 
+curl --header "content-type: text/xml" -d @request.xml http://localhost:8080/ws/pokemon
+ ```
 Métodos Disponibles
 
 - ### **getPokemonAbilities**
