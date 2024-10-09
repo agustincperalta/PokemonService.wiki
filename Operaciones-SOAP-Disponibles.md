@@ -3,32 +3,32 @@ El servicio expone los siguientes métodos SOAP para interactuar con la informac
 
 ### Métodos Disponibles
 
-- **getPokemonAbilities**
+- ### **getPokemonAbilities**
    - Descripción: Obtiene las habilidades del Pokémon dado su nombre.
    - Request: `GetPokemonAbilitiesRequest`
    - Response: `GetPokemonAbilitiesResponse`
 
-- **getPokemonBaseExperience**
+- ### **getPokemonBaseExperience**
    - Descripción: Obtiene la experiencia base del Pokémon.
    - Request: `GetPokemonBaseExperienceRequest`
    - Response: `GetPokemonBaseExperienceResponse`
 
-- **getPokemonHeldItems**
+- ### **getPokemonHeldItems**
    - Descripción: Obtiene los objetos que un Pokémon puede tener.
    - Request: `GetPokemonHeldItemsRequest`
    - Response: `GetPokemonHeldItemsResponse`
 
-- **getPokemonId**
+- ### **getPokemonId**
    - Descripción: Obtiene el ID del Pokémon.
    - Request: `GetPokemonIdRequest`
    - Response: `GetPokemonIdResponse`
 
-- **getPokemonName**
+- ### **getPokemonName**
    - Descripción: Obtiene el nombre del Pokémon.
    - Request: `GetPokemonNameRequest`
    - Response: `GetPokemonNameResponse`
 
-- **getPokemonLocationAreaEncounters**
+- ### **getPokemonLocationAreaEncounters**
    - Descripción: Obtiene las áreas donde se puede encontrar al Pokémon.
    - Request: `GetPokemonLocationAreaEncountersRequest`
    - Response: `GetPokemonLocationAreaEncountersResponse`
