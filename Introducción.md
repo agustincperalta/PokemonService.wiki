@@ -1,0 +1,1 @@
+Este servicio SOAP expone varias operaciones para obtener información sobre Pokémon en tiempo real utilizando la API de PokeAPI. Puedes obtener detalles sobre las habilidades, experiencia base, objetos retenidos, ID, áreas de encuentro y el nombre del Pokémon.
