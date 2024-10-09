@@ -114,3 +114,23 @@ Métodos Disponibles
       </soapenv:Body>
    </soapenv:Envelope>
    ```
+En caso de que exista un error, la respuesta se muestra de esta forma:
+
+   **Error Response:**
+
+   ```xml
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <SOAP-ENV:Fault>
+         <faultcode>SOAP-ENV:Server</faultcode>
+         <faultstring xml:lang="en">[Fault Reason]</faultstring>
+         <detail>
+            <ErrorDetail xmlns="http://bankaya.com/soap/pokemon/v1">
+               Error occurred while invoking SOAP service: [Fault Reason]
+            </ErrorDetail>
+         </detail>
+      </SOAP-ENV:Fault>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+   ```
