@@ -24,7 +24,7 @@ Métodos Disponibles
       <soapenv:Header/>
       <soapenv:Body>
          <pok:getPokemonAbilitiesRequest>
-            <pok:pokemonName>Pikachu</pok:pokemonName>
+            <pok:pokemonName>pikachu</pok:pokemonName>
          </pok:getPokemonAbilitiesRequest>
       </soapenv:Body>
    </soapenv:Envelope>
@@ -41,7 +41,7 @@ Métodos Disponibles
       <soapenv:Header/>
       <soapenv:Body>
          <pok:getPokemonBaseExperienceRequest>
-            <pok:pokemonName>Pikachu</pok:pokemonName>
+            <pok:pokemonName>pikachu</pok:pokemonName>
          </pok:getPokemonBaseExperienceRequest>
       </soapenv:Body>
    </soapenv:Envelope>
@@ -58,7 +58,7 @@ Métodos Disponibles
       <soapenv:Header/>
       <soapenv:Body>
          <pok:getPokemonHeldItemsRequest>
-            <pok:pokemonName>Pikachu</pok:pokemonName>
+            <pok:pokemonName>pikachu</pok:pokemonName>
          </pok:getPokemonHeldItemsRequest>
       </soapenv:Body>
    </soapenv:Envelope>
@@ -75,7 +75,7 @@ Métodos Disponibles
       <soapenv:Header/>
       <soapenv:Body>
          <pok:getPokemonIdRequest>
-            <pok:pokemonName>Pikachu</pok:pokemonName>
+            <pok:pokemonName>pikachu</pok:pokemonName>
          </pok:getPokemonIdRequest>
       </soapenv:Body>
    </soapenv:Envelope>
@@ -92,7 +92,7 @@ Métodos Disponibles
       <soapenv:Header/>
       <soapenv:Body>
          <pok:getPokemonNameRequest>
-            <pok:pokemonName>Pikachu</pok:pokemonName>
+            <pok:pokemonName>pikachu</pok:pokemonName>
          </pok:getPokemonNameRequest>
       </soapenv:Body>
    </soapenv:Envelope>
@@ -109,7 +109,7 @@ Métodos Disponibles
       <soapenv:Header/>
       <soapenv:Body>
          <pok:getPokemonLocationAreaEncountersRequest>
-            <pok:pokemonName>Pikachu</pok:pokemonName>
+            <pok:pokemonName>pikachu</pok:pokemonName>
          </pok:getPokemonLocationAreaEncountersRequest>
       </soapenv:Body>
    </soapenv:Envelope>
