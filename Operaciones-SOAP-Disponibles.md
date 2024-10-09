@@ -23,9 +23,9 @@ Métodos Disponibles
    <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:pok="http://bankaya.com/soap/pokemon/v1">
       <soapenv:Header/>
       <soapenv:Body>
-         <pok:GetPokemonAbilitiesRequest>
+         <pok:getPokemonAbilitiesRequest>
             <pok:pokemonName>Pikachu</pok:pokemonName>
-         </pok:GetPokemonAbilitiesRequest>
+         </pok:getPokemonAbilitiesRequest>
       </soapenv:Body>
    </soapenv:Envelope>
    ```
@@ -40,9 +40,9 @@ Métodos Disponibles
    <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:pok="http://bankaya.com/soap/pokemon/v1">
       <soapenv:Header/>
       <soapenv:Body>
-         <pok:GetPokemonBaseExperienceRequest>
+         <pok:getPokemonBaseExperienceRequest>
             <pok:pokemonName>Pikachu</pok:pokemonName>
-         </pok:GetPokemonBaseExperienceRequest>
+         </pok:getPokemonBaseExperienceRequest>
       </soapenv:Body>
    </soapenv:Envelope>
    ```
@@ -57,9 +57,9 @@ Métodos Disponibles
    <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:pok="http://bankaya.com/soap/pokemon/v1">
       <soapenv:Header/>
       <soapenv:Body>
-         <pok:GetPokemonHeldItemsRequest>
+         <pok:getPokemonHeldItemsRequest>
             <pok:pokemonName>Pikachu</pok:pokemonName>
-         </pok:GetPokemonHeldItemsRequest>
+         </pok:getPokemonHeldItemsRequest>
       </soapenv:Body>
    </soapenv:Envelope>
    ```
@@ -74,9 +74,9 @@ Métodos Disponibles
    <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:pok="http://bankaya.com/soap/pokemon/v1">
       <soapenv:Header/>
       <soapenv:Body>
-         <pok:GetPokemonIdRequest>
+         <pok:getPokemonIdRequest>
             <pok:pokemonName>Pikachu</pok:pokemonName>
-         </pok:GetPokemonIdRequest>
+         </pok:getPokemonIdRequest>
       </soapenv:Body>
    </soapenv:Envelope>
    ```
@@ -91,9 +91,9 @@ Métodos Disponibles
    <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:pok="http://bankaya.com/soap/pokemon/v1">
       <soapenv:Header/>
       <soapenv:Body>
-         <pok:GetPokemonNameRequest>
+         <pok:getPokemonNameRequest>
             <pok:pokemonName>Pikachu</pok:pokemonName>
-         </pok:GetPokemonNameRequest>
+         </pok:getPokemonNameRequest>
       </soapenv:Body>
    </soapenv:Envelope>
    ```
@@ -108,9 +108,9 @@ Métodos Disponibles
    <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:pok="http://bankaya.com/soap/pokemon/v1">
       <soapenv:Header/>
       <soapenv:Body>
-         <pok:GetPokemonLocationAreaEncountersRequest>
+         <pok:getPokemonLocationAreaEncountersRequest>
             <pok:pokemonName>Pikachu</pok:pokemonName>
-         </pok:GetPokemonLocationAreaEncountersRequest>
+         </pok:getPokemonLocationAreaEncountersRequest>
       </soapenv:Body>
    </soapenv:Envelope>
    ```
